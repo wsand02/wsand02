@@ -11,3 +11,4 @@ I’ve been programming since 2015, starting with Lua. These days I mostly build
 
 ## Public Github Stats
 ![Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
