@@ -7,7 +7,7 @@ I'm William Sandbrink.
 
 ## About me
 
-I’ve been programming since 2015, starting with Lua. These days I mostly build web applications and tools with Go, React/TypeScript and Rust. My projects include a self-hosted media server and MIDI/audio tools. I have a CS degree from Karlstad University and I’m looking for a developer role in Stockholm.
+I’ve been programming since 2015, starting with Lua. These days I mostly build web applications and tools with Go, React/TypeScript and Rust. My projects include a self-hosted media server and MIDI/audio tools.
 
 ## Public Github Stats
 ![Stats](./profile/stats.svg)
