@@ -7,7 +7,9 @@ I'm William Sandbrink.
 
 ## About me
 
-I’ve been programming since 2015, starting with Lua. These days I mostly build web applications and tools with Go, React/TypeScript and Rust. My projects include a self-hosted media server and MIDI/audio tools.
+I've been programming since 2015, starting with Lua. These days I work on game development, software systems and developer tools using C++, Go, Rust, and TypeScript.
+
+My projects range from self-hosted media servers and MIDI/audio tools to game development with Unreal Engine, Unity, Godot and Ren'Py.
 
 ## Public Github Stats
 ![Stats](./profile/stats.svg)
